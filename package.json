@@ -13,6 +13,7 @@
   },
   "dependencies": {
     "@fontsource-variable/geist": "^5.3.1",
+    "@supabase/ssr": "^0.12.7",
     "@tailwindcss/vite": "^4.3.5",
     "@tanstack/react-devtools": "0.10.15",
     "@tanstack/react-router": "1.171.0",
